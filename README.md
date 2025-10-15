@@ -1,0 +1,2 @@
+# pswmanager2
+ A secure and user-friendly password manager built with Flutter and Firebase. Store and manage your passwords safely, with AES-256 encryption ensuring your data stays private.  Key Features:  End-to-End Encryption (AES-256) for all passwords  Offline Support with local encrypted storage  Cloud Sync via Firebase for cross-device access  Cross-Platform mobile app  Securely manage your credentials without worrying about a backend server.
